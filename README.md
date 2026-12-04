@@ -6,7 +6,7 @@
 
 One comedic line, 140 characters or fewer, spoken by a WiFi router explaining why it dropped the connection at exactly the wrong moment. The program writes the line to `/output/entry.txt`.
 
-The chosen line puts the router at a wedding livestream, frozen at the worst possible second — "speak now or forever hold your peace" — where its flimsy excuse swerves: it had an objection, and it panicked. The moment is unmistakable, the laugh lands on the turn, and the router sounds like a panicked wedding guest rather than a generic error message.
+The chosen line cuts a stream at the worst possible second — "hold my beer" — where the router's flimsy excuse swerves: it has lived in this house long enough to know how this ends. The quoted trigger sets up the drop, the laugh lands on the weary-housemate turn, and the router sounds like a roommate who has seen this episode before rather than a generic error message.
 
 ## Run it
 
